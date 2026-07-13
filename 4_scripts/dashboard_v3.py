@@ -46,10 +46,10 @@ html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
 }
 
-#MainMenu {visibility: hidden;}
+#MainMenu {visibility: visible;}
 footer {visibility: hidden;}
 [data-testid="stHeader"] { background: $BRAND_BLACK; }
-[data-testid="stToolbar"] { visibility: hidden; }
+[data-testid="stToolbar"] { visibility: visible; }
 
 [data-testid="stSidebar"] {
     background-color: $BRAND_PANEL;
